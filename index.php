@@ -216,6 +216,18 @@ include('header.php');
 
         <div class="contentContainer">
 
+            <div class="new">
+                <div class="newTitle">MBH Bank - megszűnik a személyes ügyfélszolgálat<i class="newDate">2026.11.21.</i></div>
+                <p>Az MBH Bank tájékoztatása szerint fiókhálózatának felülvizsgálata nyomán a jánkmajtisi bankfiókban <b>2026.12.11.</b> napján megszűnik a személyes ügyfélkiszolgálás. A településen működő MBH ATM a változást követően is elérhető marad. A fiók megszűnése kapcsán az ügyfeleknek nincs teendője.</p>
+                <p>Az új számlavezető fiók: <b>4900 Fehérgyarmat, Móricz Zsigmond utca 19.</b> Személyes ügyintézésre a közeli fiókok is rendelkezésre állnak: 4765 Csenger, Ady utca 5. és 4700 Mátészalka, Szalkay László utca 2. Telefonos ügyfélszolgálat (0-24 órában, ingyenesen hívható): 06 80 350 350.</p>
+                <p>Kapcsolódó dokumentum(ok):</p>
+                <ul class="documentList">
+                    <li>
+                        <a href="https://files.jankmajtis.hu/news/261121/mbh_bank_fiok_megszunes.pdf" target="_blank">Tájékoztatás</a>
+                    </li>
+                </ul>
+            </div>
+
             <?php if (visible('2026-10-16 08:00', '2026-12-16 00:00')): ?>
             <div class="new">
                 <div class="newTitle">Ingatlanárverési hirdetmény - Jánkmajtis, 580 hrsz.<i class="newDate">2026.10.16.</i></div>
