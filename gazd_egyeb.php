@@ -64,6 +64,46 @@ include('header.php');
                             <td><a href="https://files.jankmajtis.hu/gazdalkodas/2025. évi Kozkázatelemzés Jánkmajtis-Darnó Intézményfenntartó Társulás.doc" target="_href">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
                         </tr>
                         <tr>
+                            <td>2027. éves Belső ell.-i Terv Darnó Község Önkormányzata és Intézményei</td>
+                            <td><a href="https://files.jankmajtis.hu/gazdalkodas/2027. éves Belső ell.-i Terv Darnó Község Önkormányzata és Intézményei.pdf" target="_href">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
+                        </tr>
+                        <tr>
+                            <td>2027. éves Belső ell.-i Terv Jánkmajtis Község Önkormányzata, Intézményei és Közös Hivatala</td>
+                            <td><a href="https://files.jankmajtis.hu/gazdalkodas/2027. éves Belső ell.-i Terv Jánkmajtis Község Önkormányzata, Intézményei és Közös Hivatala.pdf" target="_href">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
+                        </tr>
+                        <tr>
+                            <td>2027. éves Belső ell.-i Terv Jánkmajtis Község Roma Nemzetiségi Önkormányzata</td>
+                            <td><a href="https://files.jankmajtis.hu/gazdalkodas/2027. éves Belső ell.-i Terv Jánkmajtis Község Roma Nemzetiségi Önkormányzata.pdf" target="_href">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
+                        </tr>
+                        <tr>
+                            <td>2027. éves Belső ell.-i Terv Jánkmajtis-Csegöld Víziközmű Beruházási Társulás</td>
+                            <td><a href="https://files.jankmajtis.hu/gazdalkodas/2027. éves Belső ell.-i Terv Jánkmajtis-Csegöld Víziközmű Beruházási Társulás.pdf" target="_href">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
+                        </tr>
+                        <tr>
+                            <td>2027. éves Belső ell.-i Terv Jánkmajtis-Darnó Intézményfenntartó Társulás</td>
+                            <td><a href="https://files.jankmajtis.hu/gazdalkodas/2027. éves Belső ell.-i Terv Jánkmajtis-Darnó Intézményfenntartó Társulás.pdf" target="_href">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
+                        </tr>
+                        <tr>
+                            <td>2027. évi Kozkázatelemzés Darnó Község Önkormányzata és Intézményei</td>
+                            <td><a href="https://files.jankmajtis.hu/gazdalkodas/2027. évi Kozkázatelemzés Darnó Község Önkormányzata és Intézményei.pdf" target="_href">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
+                        </tr>
+                        <tr>
+                            <td>2027. évi Kozkázatelemzés Jánkmajtis Község Önkormányzata, Intézményei és Közös Hivatala</td>
+                            <td><a href="https://files.jankmajtis.hu/gazdalkodas/2027. évi Kozkázatelemzés Jánkmajtis Község Önkormányzata, Intézményei és Közös Hivatala.pdf" target="_href">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
+                        </tr>
+                        <tr>
+                            <td>2027. évi Kozkázatelemzés Jánkmajtis Község Roma Nemzetiségi Önkormányzata</td>
+                            <td><a href="https://files.jankmajtis.hu/gazdalkodas/2027. évi Kozkázatelemzés Jánkmajtis Község Roma Nemzetiségi Önkormányzata.pdf" target="_href">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
+                        </tr>
+                        <tr>
+                            <td>2027. évi Kozkázatelemzés Jánkmajtis-Csegöld Víziközmű Beruházási Társulás</td>
+                            <td><a href="https://files.jankmajtis.hu/gazdalkodas/2027. évi Kozkázatelemzés Jánkmajtis-Csegöld Víziközmű Beruházási Társulás.pdf" target="_href">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
+                        </tr>
+                        <tr>
+                            <td>2027. évi Kozkázatelemzés Jánkmajtis-Darnó Intézményfenntartó Társulás</td>
+                            <td><a href="https://files.jankmajtis.hu/gazdalkodas/2027. évi Kozkázatelemzés Jánkmajtis-Darnó Intézményfenntartó Társulás.pdf" target="_href">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
+                        </tr>
+                        <tr>
                             <td>Ellenőrzési jelentés utóellenőrzés Jánkmajtis Község Roma Nemzetiségi Önkormányzata</td>
                             <td><a href="https://files.jankmajtis.hu/gazdalkodas/Ellenőrzési jelentés utóellenőrzés Jánkmajtis Község Roma Nemzetiségi Önkormányzata.pdf" target="_href">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
                         </tr>
@@ -74,6 +114,46 @@ include('header.php');
                         <tr>
                             <td>Ellenőrzési jelentés utóellenőrzés Jánkmajtis-Darnó Intézményfenntartó Társulás</td>
                             <td><a href="https://files.jankmajtis.hu/gazdalkodas/Ellenőrzési jelentés utóellenőrzés Jánkmajtis-Darnó Intézményfenntartó Társulás.pdf" target="_href">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
+                        </tr>
+                        <tr>
+                            <td>Előirányzat-felhasználás jelentés Darnó Község Önkormányzata és Intézményei</td>
+                            <td><a href="https://files.jankmajtis.hu/gazdalkodas/Előirányzat-felhasználás jelentés Darnó Község Önkormányzata és Intézményei.pdf" target="_href">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
+                        </tr>
+                        <tr>
+                            <td>Előirányzat-felhasználás jelentés Jánkmajtis Község Önkormányzata, Intézményei és Közös Hivatala</td>
+                            <td><a href="https://files.jankmajtis.hu/gazdalkodas/Előirányzat-felhasználás jelentés Jánkmajtis Község Önkormányzata, Intézményei és Közös Hivatala.pdf" target="_href">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
+                        </tr>
+                        <tr>
+                            <td>Előirányzat-felhasználás jelentés Jánkmajtis Község Roma Nemzetiségi Önkormányzata</td>
+                            <td><a href="https://files.jankmajtis.hu/gazdalkodas/Előirányzat-felhasználás jelentés Jánkmajtis Község Roma Nemzetiségi Önkormányzata.pdf" target="_href">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
+                        </tr>
+                        <tr>
+                            <td>Előirányzat-felhasználás jelentés Jánkmajtis-Csegöld Víziközmű Beruházási Társulás</td>
+                            <td><a href="https://files.jankmajtis.hu/gazdalkodas/Előirányzat-felhasználás jelentés Jánkmajtis-Csegöld Víziközmű Beruházási Társulás.pdf" target="_href">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
+                        </tr>
+                        <tr>
+                            <td>Előirányzat-felhasználás jelentés Jánkmajtis-Darnó Intézményfenntartó Társulás</td>
+                            <td><a href="https://files.jankmajtis.hu/gazdalkodas/Előirányzat-felhasználás jelentés Jánkmajtis-Darnó Intézményfenntartó Társulás.pdf" target="_href">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
+                        </tr>
+                        <tr>
+                            <td>Értesítő levél előirányzat-felhasználás Darnó Község Önkormányzata és Intézményei</td>
+                            <td><a href="https://files.jankmajtis.hu/gazdalkodas/Értesítő levél előirányzat-felhasználás Darnó Község Önkormányzata és Intézményei.pdf" target="_href">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
+                        </tr>
+                        <tr>
+                            <td>Értesítő levél előirányzat-felhasználás Jánkmajtis Község Önkormányzata, Intézményei és Közös Hivatala</td>
+                            <td><a href="https://files.jankmajtis.hu/gazdalkodas/Értesítő levél előirányzat-felhasználás Jánkmajtis Község Önkormányzata, Intézményei és Közös Hivatala.pdf" target="_href">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
+                        </tr>
+                        <tr>
+                            <td>Értesítő levél előirányzat-felhasználás Jánkmajtis Község Roma Nemzetiségi Önkormányzata</td>
+                            <td><a href="https://files.jankmajtis.hu/gazdalkodas/Értesítő levél előirányzat-felhasználás Jánkmajtis Község Roma Nemzetiségi Önkormányzata.pdf" target="_href">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
+                        </tr>
+                        <tr>
+                            <td>Értesítő levél előirányzat-felhasználás Jánkmajtis-Csegöld Víziközmű Beruházási Társulás</td>
+                            <td><a href="https://files.jankmajtis.hu/gazdalkodas/Értesítő levél előirányzat-felhasználás Jánkmajtis-Csegöld Víziközmű Beruházási Társulás.pdf" target="_href">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
+                        </tr>
+                        <tr>
+                            <td>Értesítő levél előirányzat-felhasználás Jánkmajtis-Darnó Intézményfenntartó Társulás</td>
+                            <td><a href="https://files.jankmajtis.hu/gazdalkodas/Értesítő levél előirányzat-felhasználás Jánkmajtis-Darnó Intézményfenntartó Társulás.pdf" target="_href">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
                         </tr>
                         <tr>
                             <td>Értesítő levél főkönyvi könyvelés Jánkmajtis Község Roma Nemzetiségi Önkormányzata</td>

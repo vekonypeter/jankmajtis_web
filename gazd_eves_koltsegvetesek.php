@@ -96,6 +96,10 @@ include('header.php');
                             <td><a href="https://files.jankmajtis.hu/gazdalkodas/Óvoda 2026. költségvetés.pdf" target="_blank">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
                         </tr>
                         <tr>
+                            <td>Óvoda 2026. költségvetés módosítás</td>
+                            <td><a href="https://files.jankmajtis.hu/gazdalkodas/ovoda_2026_kv_mod.pdf" target="_blank">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
+                        </tr>
+                        <tr>
                             <td>Óvoda beszámoló 2023</td>
                             <td><a href="https://files.jankmajtis.hu/gazdalkodas/Óvoda beszámoló 2023.pdf" target="_blank">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
                         </tr>
@@ -142,6 +146,10 @@ include('header.php');
                         <tr>
                             <td>Roma 2026 költségvetés</td>
                             <td><a href="https://files.jankmajtis.hu/gazdalkodas/Roma 2026 költségvetés.pdf" target="_blank">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
+                        </tr>
+                        <tr>
+                            <td>Roma 2026 költségvetés módosítás</td>
+                            <td><a href="https://files.jankmajtis.hu/gazdalkodas/roma_2026_kv_mod.pdf" target="_blank">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
                         </tr>
                         <tr>
                             <td>Társulás 2024 költségvetés</td>
@@ -194,6 +202,10 @@ include('header.php');
                         <tr>
                             <td>Víziközmű 2026 költségvetés</td>
                             <td><a href="https://files.jankmajtis.hu/gazdalkodas/Víziközmű 2026 költségvetés.pdf" target="_blank">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
+                        </tr>
+                        <tr>
+                            <td>Víziközmű 2026 költségvetés módosítás</td>
+                            <td><a href="https://files.jankmajtis.hu/gazdalkodas/vizikozmu_2026_kv_mod.pdf" target="_blank">Letöltés<i class="fa-solid fa-menu fa-file-pdf"></i></a></td>
                         </tr>
                     </table>
                 </div>
