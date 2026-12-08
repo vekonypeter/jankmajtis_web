@@ -153,11 +153,23 @@ need to become R2 URLs after acceptance (Step 7).
 
 ## Step 6 — Hand off for local review
 
-**Start the preview server yourself** — don't ask the user to run it. Run
-`php -S 127.0.0.1:8765` from repo root in the background (skip if already
-listening), check the changed page returns 200, then give the user the direct URL
-(e.g. `http://127.0.0.1:8765/index.php`). The document links resolve against the
-local `news/`/`docs/` copies. Tell the user what changed and wait for approval.
+**Start the preview server yourself** — don't ask the user to run it. Run it from repo
+root in the background, with the skill's router:
+
+```bash
+php -S 127.0.0.1:8765 .claude/skills/email-updates/preview_router.php
+```
+
+If 8765 is taken by something that isn't this preview, leave that process alone and use
+the next free port. Check each changed page returns 200, then give the user the direct
+URLs (e.g. `http://127.0.0.1:8765/index.php`) with what is new on each. The document
+links resolve against the local `news/`/`docs/` copies. Wait for approval.
+
+**The router highlights the new content** in yellow — table rows and news blocks that
+the uncommitted working tree adds to the page — with a count badge bottom-right, and
+scrolls to the first one. It only alters the preview response: tracked pages stay
+untouched, so there is nothing to strip before deploy. It reads `git diff`, so it works
+only until the commit in Step 7.
 
 The `php -S` preview **ignores `visible()` start times** (end times still apply), so
 scheduled items show exactly as they will look once live — no temporary date edits.
