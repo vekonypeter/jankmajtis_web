@@ -94,6 +94,21 @@ Stage downloads under `sandbox/claude/emails_<YYMMDD>/<messageId>/`.
   `pdftoppm -png -r 110 -f 1 -l 1 in.pdf out` → Read the PNG. The letterhead tells
   you Jánkmajtis vs Darnó when the filename doesn't.
 - **`.docx`** — unzip and read `word/document.xml`; images live in `word/media/`.
+- **Word attachments (`.doc`/`.docx`) meant for publishing** — always flag them in the
+  Step 4 plan and ask whether to convert to PDF. Recommend converting: published
+  documents almost always should be PDFs. The one exception is a form people have to
+  download and fill in — that stays a Word file. Convert with LibreOffice in an offline
+  container (the `gotenberg/gotenberg:8` image is kept on this machine for this; `pandoc`
+  and `soffice` are not installed, and `textutil` → browser print loses table layout):
+  ```bash
+  docker run --rm --network none -e HOME=/tmp \
+    -v "$PWD/<dir with docs>:/in:ro" -v "$PWD/<output dir>:/out" \
+    --entrypoint sh gotenberg/gotenberg:8 \
+    -c 'soffice --headless --convert-to pdf --outdir /out /in/*.doc*'
+  ```
+  Output keeps the source filename with `.pdf`. Render a few pages to check the layout
+  (fonts fall back to Liberation/Noto — same metrics, pagination holds). Link the PDF,
+  not the Word file.
 - **Rotation:** many scans are landscape with sideways content. Fix losslessly with
   pypdf in `sandbox/claude/venv/`; `p.rotate(90)` = clockwise. **Verify direction
   by re-rendering** — sibling PDFs in one mail can be rotated opposite ways.
@@ -108,7 +123,7 @@ Stage downloads under `sandbox/claude/emails_<YYMMDD>/<messageId>/`.
 ## Step 4 — Plan and get approval
 
 Print a compact summary table: item → type → target file → planned R2 path →
-title/date → display window (visible from / until, or "—"). List anything skipped as a duplicate and why. **Wait for the user's
+title/date → display window (visible from / until, or "—"). List anything skipped as a duplicate and why. If any attachment is a Word file, say so (count + which items) and ask whether to convert to PDF (see Step 3). **Wait for the user's
 approval before editing.**
 
 ## Step 5 — Make the changes (local, with **local links** for preview)
