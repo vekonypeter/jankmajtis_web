@@ -216,6 +216,34 @@ include('header.php');
 
         <div class="contentContainer">
 
+            <?php if (visible(null, '2027-02-10 00:00')): ?>
+            <div class="new">
+                <div class="newTitle">Ingatlanárverési hirdetmény - Jánkmajtis, 349 hrsz.<i class="newDate">2026.12.12.</i></div>
+                <p>Dr. Prekub János Róbert önálló bírósági végrehajtó (ügyszám: 0807.V.1122/2026/103) árverésre bocsátja a Jánkmajtis belterület 349 helyrajzi számú (Honvéd utca 1.), 1669 m<sup>2</sup> alapterületű lakóingatlan 1/2 tulajdoni hányadát. Kikiáltási ár: <b>3 750 000 Ft</b>.</p>
+                <p>Vételi ajánlattétel időtartama: <b>2026.12.11. - 2027.02.09. 20:00</b>, helye: <a target="_blank" href="https://arveres.mbvk.hu">arveres.mbvk.hu</a> (Elektronikus Árverési Rendszer).</p>
+                <p>Kapcsolódó dokumentum(ok):</p>
+                <ul class="documentList">
+                    <li>
+                        <a href="https://files.jankmajtis.hu/news/261212/ingatlanarveres_jm349_2026.pdf" target="_blank">Hirdetmény</a>
+                    </li>
+                </ul>
+            </div>
+            <?php endif; ?>
+
+            <?php if (visible(null, '2027-01-20 00:00')): ?>
+            <div class="new">
+                <div class="newTitle">Ingatlanárverési hirdetmény - Jánkmajtis, 499 hrsz.<i class="newDate">2026.12.12.</i></div>
+                <p>Dr. Prekub János Róbert önálló bírósági végrehajtó (ügyszám: 0807.V.2084/2025/65) árverésre bocsátja a Jánkmajtis belterület 499 helyrajzi számú (Dózsa György utca 29.), 2996 m<sup>2</sup> alapterületű lakóingatlan 1/4 tulajdoni hányadát. Kikiáltási ár: <b>1 350 000 Ft</b>.</p>
+                <p>Vételi ajánlattétel időtartama: <b>2026.11.20. - 2027.01.19. 12:00</b>, helye: <a target="_blank" href="https://arveres.mbvk.hu">arveres.mbvk.hu</a> (Elektronikus Árverési Rendszer).</p>
+                <p>Kapcsolódó dokumentum(ok):</p>
+                <ul class="documentList">
+                    <li>
+                        <a href="https://files.jankmajtis.hu/news/261212/ingatlanarveres_jm499_2026.pdf" target="_blank">Hirdetmény</a>
+                    </li>
+                </ul>
+            </div>
+            <?php endif; ?>
+
             <div class="new">
                 <div class="newTitle">MBH Bank - megszűnik a személyes ügyfélszolgálat<i class="newDate">2026.11.21.</i></div>
                 <p>Az MBH Bank tájékoztatása szerint fiókhálózatának felülvizsgálata nyomán a jánkmajtisi bankfiókban <b>2026.12.11.</b> napján megszűnik a személyes ügyfélkiszolgálás. A településen működő MBH ATM a változást követően is elérhető marad. A fiók megszűnése kapcsán az ügyfeleknek nincs teendője.</p>
