@@ -14,15 +14,26 @@ ob_start();
 include $file;
 $html = ob_get_clean();
 
-$diff = (string)shell_exec('git diff -U0 -- ' . escapeshellarg(ltrim($path, '/')));
+$rel = escapeshellarg(ltrim($path, '/'));
+$diff = (string)shell_exec('git diff -U0 -- ' . $rel);
+$visible = function ($line) {
+    $text = html_entity_decode(strip_tags($line), ENT_QUOTES | ENT_HTML5, 'UTF-8');
+    return Normalizer::normalize(trim(preg_replace('/\s+/u', ' ', $text)), Normalizer::FORM_C);
+};
+// Boilerplate the new content shares with existing blocks ("Kapcsolódó dokumentum(ok):",
+// a common external link) must not count as new, or every older block lights up too.
+$committed = (string)shell_exec('git show HEAD:' . $rel . ' 2>/dev/null');
+$oldTexts = array_flip(array_map($visible, explode("\n", $committed)));
 preg_match_all('/^\+(?!\+\+)(.*)$/m', $diff, $added);
 $urls = [];
 $texts = [];
 foreach ($added[1] as $line) {
-    if (preg_match_all('/(?:href|src)="([^"]+)"/', $line, $m)) $urls = array_merge($urls, $m[1]);
+    if (preg_match_all('/(?:href|src)="([^"]+)"/', $line, $m)) {
+        foreach ($m[1] as $u) if (strpos($committed, '"' . $u . '"') === false) $urls[] = $u;
+    }
     // Visible text of the added line; short fragments would match unrelated blocks.
-    $text = trim(preg_replace('/\s+/u', ' ', html_entity_decode(strip_tags($line), ENT_QUOTES | ENT_HTML5, 'UTF-8')));
-    if (mb_strlen($text) >= 12) $texts[] = $text;
+    $text = $visible($line);
+    if (mb_strlen($text) >= 12 && !isset($oldTexts[$text])) $texts[] = $text;
 }
 $data = json_encode(['urls' => array_values(array_unique($urls)), 'texts' => array_values(array_unique($texts))],
     JSON_UNESCAPED_UNICODE | JSON_HEX_TAG);
