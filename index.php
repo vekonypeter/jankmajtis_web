@@ -216,6 +216,52 @@ include('header.php');
 
         <div class="contentContainer">
 
+            <div class="new">
+                <div class="newTitle">Hirdetmény - Madárinfluenza: megfigyelési/felügyeleti körzet elrendelése<i class="newDate">2026.12.23.</i></div>
+                <p>A Szabolcs-Szatmár-Bereg Megyei Kormányhivatal (ügyiratszám: SZ/82/04268-3/2026) a Kölcsén megállapított magas patogenitású madárinfluenza kitörés miatt megfigyelési/felügyeleti körzetet rendelt el a kitörés köré meghúzott 10 km sugarú körben. Az érintett települések között <b>Darnó</b> is szerepel.</p>
+                <p>A megfigyelési körzetben lévő baromfitartó gazdaságokra és háztáji udvarokra vonatkozó legfontosabb előírások:</p>
+                <ul>
+                    <li>A gazdaságok be- és kijáratánál a járművek és személyek fertőtlenítésére alkalmas eszközt és fertőtlenítőszert kell elhelyezni.</li>
+                    <li>Baromfi és más, fogságban tartott madarak, valamint háziasított emlősfajok csak a megyei kormányhivatal engedélyével vihetők be a gazdaságba, illetve onnan ki.</li>
+                    <li>A megnövekedett megbetegedési vagy elhullási arányt, a takarmány- és vízfelvétel, illetve a tojástermelés csökkenését, valamint a madárinfluenzára utaló bármely tünetet haladéktalanul jelenteni kell a járási hivatalnak.</li>
+                    <li>Tilos a baromfi, a napos baromfi és a tojás mozgatása a körzeten belül, valamint kiszállítása a körzetből.</li>
+                    <li>Tilos a használt alom, trágya, hígtrágya kivitele, szétszórása.</li>
+                    <li>Tilos baromfi vagy más, fogságban tartott madarak vásárainak, piacainak, kiállításainak tartása.</li>
+                </ul>
+                <p><b>A határozat visszavonásig érvényes.</b> A részletes előírások a határozatban olvashatók.</p>
+                <p>Kapcsolódó dokumentum(ok):</p>
+                <ul class="documentList">
+                    <li>
+                        <a href="https://files.jankmajtis.hu/news/261223/madarinfluenza_megfigyelesi_korzet_hatarozat.pdf" target="_blank">Határozat</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="new">
+                <div class="newTitle">Tájékoztatás magas patogenitású madárinfluenza megjelenéséről<i class="newDate">2026.12.23.</i></div>
+                <p>
+                    <a href="https://files.jankmajtis.hu/news/261223/madarinfluenza_terkep_kolcse.jpg" target="_blank"><img src="https://files.jankmajtis.hu/news/261223/madarinfluenza_terkep_kolcse.jpg" alt="Madárinfluenza - védőkörzet és megfigyelési körzet Kölcse körül" style="max-width: 100%; width: 500px; height: auto; box-shadow: 2px 2px 5px #000000; margin: 20px 0 15px;" /></a>
+                </p>
+                <p>A Nemzeti Élelmiszerlánc-biztonsági Hivatal (Nébih) tájékoztatása szerint a Szabolcs-Szatmár-Bereg megyei Kölcse településen található tenyészkacsa telepről származó mintákból magas patogenitású madárinfluenza (H5N1) vírust mutattak ki. Az érintett állomány felszámolásáról intézkedtek, a járványügyi nyomozás megkezdődött.</p>
+                <p>A kitörés körül 3 km-es védőkörzetet és 10 km-es felügyeleti (megfigyelési) körzetet állítottak fel, ezeken a területeken a jogszabályokban meghatározott korlátozások és tiltások léptek életbe.</p>
+                <p>A járvány aktuális hírei és a betegséggel kapcsolatos hasznos információk a Nébih folyamatosan frissülő oldalán érhetők el: <a target="_blank" href="https://portal.nebih.gov.hu/hu/madarinfluenza">portal.nebih.gov.hu/hu/madarinfluenza</a></p>
+                <p>Kapcsolódó dokumentum(ok):</p>
+                <ul class="documentList">
+                    <li>
+                        <a href="https://files.jankmajtis.hu/news/261223/madarinfluenza_nebih_tajekoztato.pdf" target="_blank">Tájékoztató levél</a>
+                    </li>
+                    <li>
+                        <a href="https://files.jankmajtis.hu/news/261223/madarinfluenza_terkep_kolcse.jpg" target="_blank">Térkép - Kölcse és környéke</a>
+                    </li>
+                    <li>
+                        <a href="https://files.jankmajtis.hu/news/261223/madarinfluenza_terkep_orszagos.jpg" target="_blank">Térkép - országos</a>
+                    </li>
+                    <li>
+                        <a href="https://files.jankmajtis.hu/news/261223/madarinfluenza_telepuleslista.pdf" target="_blank">Érintett települések listája</a>
+                    </li>
+                </ul>
+            </div>
+
             <?php if (visible(null, '2027-02-10 00:00')): ?>
             <div class="new">
                 <div class="newTitle">Ingatlanárverési hirdetmény - Jánkmajtis, 349 hrsz.<i class="newDate">2026.12.12.</i></div>
